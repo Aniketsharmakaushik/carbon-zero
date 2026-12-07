@@ -1,73 +1,85 @@
-# Welcome to your Lovable project
+# 🌱 Carbon-Zero
 
-## Project info
+### Calculate Your Carbon Footprint. Take Action. Build a Greener Future.
 
-**URL**: https://lovable.dev/projects/37a17cf5-0228-4bc7-85b8-10ccdfad3842
+Carbon-Zero is a sustainability-focused web application designed to help users understand their environmental impact by calculating their carbon footprint and exploring ways to reduce carbon emissions through more sustainable everyday choices.
 
-## How can I edit this code?
+## 🌍 About the Project
 
-There are several ways of editing your application.
+Climate change is a global challenge, and individual actions can contribute to a more sustainable future. Carbon-Zero aims to make environmental awareness more accessible by helping users understand their carbon footprint and identify opportunities to adopt eco-friendly habits.
 
-**Use Lovable**
+The project focuses on turning carbon footprint awareness into practical action by providing a simple and accessible digital experience.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/37a17cf5-0228-4bc7-85b8-10ccdfad3842) and start prompting.
+## ✨ Features
 
-Changes made via Lovable will be committed automatically to this repo.
+- 🌍 **Carbon Footprint Calculation:** Estimate your carbon footprint based on the information provided.
+- 🌱 **Sustainability Awareness:** Understand how everyday activities can contribute to carbon emissions.
+- ♻️ **Emission Reduction:** Explore ways to reduce your environmental impact through sustainable choices.
+- 💻 **User-Friendly Interface:** Access sustainability-related features through a simple web interface.
+- 🌿 **Environmental Responsibility:** Encourage eco-conscious habits and a greener lifestyle.
 
-**Use your preferred IDE**
+## 🎯 Project Objectives
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- Promote awareness of individual carbon footprints.
+- Encourage environmentally responsible decisions.
+- Help users identify opportunities to reduce carbon emissions.
+- Use web technology to make sustainability information accessible.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## 🛠️ Technology Stack
 
-Follow these steps:
+The application is built using web development technologies.
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+- **Frontend:** HTML, CSS, JavaScript
+- **Deployment:** Netlify
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+*Note: Update the technology stack if your current implementation uses additional frameworks or technologies.*
 
-# Step 3: Install the necessary dependencies.
-npm i
+## 🚀 Live Demo
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+Explore the deployed application:
 
-**Edit a file directly in GitHub**
+**[Carbon-Zero Live Website](https://carbonxero.netlify.app/)**
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 📂 GitHub Repository
 
-**Use GitHub Codespaces**
+View the source code and project files:
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+**[Carbon-Zero on GitHub](https://github.com/sakshamengineer/Carbon-zero)**
 
-## What technologies are used for this project?
+## 💻 Run Locally
 
-This project is built with:
+1. Clone the repository:
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+   ```bash
+   git clone https://github.com/sakshamengineer/Carbon-zero.git
+   ```
 
-## How can I deploy this project?
+2. Navigate to the project directory:
 
-Simply open [Lovable](https://lovable.dev/projects/37a17cf5-0228-4bc7-85b8-10ccdfad3842) and click on Share -> Publish.
+   ```bash
+   cd Carbon-zero
+   ```
 
-## Can I connect a custom domain to my Lovable project?
+3. Open the project in your preferred code editor.
 
-Yes, you can!
+4. Run the application using your development environment. For a static website, you can open `index.html` in your browser or use the VS Code Live Server extension.
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## 🌿 Future Improvements
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+- Add more detailed carbon footprint categories.
+- Introduce personalized recommendations for reducing emissions.
+- Provide visualizations of carbon footprint data.
+- Add historical tracking to monitor changes over time.
+- Integrate reliable emission-factor datasets or APIs for improved estimates.
+
+## 🌎 Our Mission
+
+Carbon-Zero aims to make sustainability easier to understand and practice. By helping people measure their environmental impact and discover practical ways to reduce emissions, the project encourages small changes that can contribute to a greener future.
+
+**Measure your impact. Reduce your footprint. Make every choice count.**
+
+---
+
+Developed by **[Saksham Gupta](https://github.com/sakshamengineer)**
+
+[GitHub](https://github.com/sakshamengineer) · [LinkedIn](https://www.linkedin.com/in/sakshamgupta06/)
