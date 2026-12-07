@@ -80,6 +80,6 @@ Carbon-Zero aims to make sustainability easier to understand and practice. By he
 
 ---
 
-Developed by **[Saksham Gupta](https://github.com/sakshamengineer)**
+Developed by **[Aniket ](https://github.com/Aniketsharmakaushik)**
 
-[GitHub](https://github.com/sakshamengineer) · [LinkedIn](https://www.linkedin.com/in/sakshamgupta06/)
+[GitHub](https://github.com/Aniketsharmakaushik) · [LinkedIn](www.linkedin.com/in/aniket-482a66304)
